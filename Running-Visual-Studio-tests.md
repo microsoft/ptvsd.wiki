@@ -6,7 +6,7 @@ More detailed/verbose build instructions are available at https://github.com/mic
   * Visual Studio extension development
 * Clone https://github.com/microsoft/ptvs or your own fork
 * Run PTVS\Python\Prerequisites\EnableSkipVerification.reg
-* Run PTVS\Python\Prerequisites\deploy_test_targets.cmd
+* Run as Admin PTVS\Python\Prerequisites\deploy_test_targets.cmd
 * Open PTVS\Python\PythonTools.sln
 * Build solution
 * F5 to launch Visual Studio experimental instance
