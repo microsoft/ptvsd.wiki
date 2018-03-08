@@ -9,7 +9,6 @@ More detailed/verbose build instructions are available at https://github.com/mic
 * Run PTVS\Python\Prerequisites\deploy_test_targets.cmd
 * Open PTVS\Python\PythonTools.sln
 * Build solution
-
 * F5 to launch Visual Studio experimental instance
 * Check experimental debugger option in Tools/Options/Python/Experimental, close and relaunch VS
   * This is only needed for manual testing, the automated tests bypass the option
@@ -17,7 +16,6 @@ More detailed/verbose build instructions are available at https://github.com/mic
 * Select the Python environment you want to run the tests under
 * Click on Make this the default environment for new projects
 * Install/update ptvsd in that environment
-
 * Open Test Explorer, select Group by Class from the toolbar
 * Right-click on DebugProjectUITestsExperimental and Run Tests
 * This will launch the Visual Studio experimental instance and run the tests
