@@ -16,6 +16,7 @@ More detailed/verbose build instructions are available at https://github.com/mic
 * Select the Python environment you want to run the tests under
 * Click on Make this the default environment for new projects
 * Install/update ptvsd in that environment
+* Close Visual Studio experimental instance
 * Open Test Explorer, select Group by Class from the toolbar
 * Right-click on DebugProjectUITestsExperimental and Run Tests
 * This will launch the Visual Studio experimental instance and run the tests
