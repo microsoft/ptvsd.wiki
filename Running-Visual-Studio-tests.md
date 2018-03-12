@@ -21,3 +21,5 @@ More detailed/verbose build instructions are available at https://github.com/mic
 * Right-click on DebugProjectUITestsExperimental and Run Tests
 * This will launch the Visual Studio experimental instance and run the tests
 * Wait for test run to complete
+
+Note: We're waiting for a fix from the adapter host team. Right now, all tests are failing.
